@@ -4,100 +4,100 @@
   <id>https://ai-cost-radar-nlu.pages.dev/feeds/price-changes.xml</id>
   <link href="https://ai-cost-radar-nlu.pages.dev/feeds/price-changes.xml" rel="self" type="application/atom+xml"/>
   <link href="https://ai-cost-radar-nlu.pages.dev/" rel="alternate" type="text/html"/>
-  <updated>2026-12-04T00:17:51Z</updated>
+  <updated>2026-12-05T06:41:44Z</updated>
   <author>
     <name>AI Cost Radar</name>
   </author>
   <entry>
-    <title>[规则巡检预警 2026-12-04] 火山方舟 Coding Plan 编程套餐 (volcengine-coding-plan)</title>
-    <id>https://ai-cost-radar-nlu.pages.dev/feeds/price-changes.xml#delta-0-volcengine-coding-plan-2026-12-04</id>
+    <title>[规则巡检预警 2026-12-05] 火山方舟 Coding Plan 编程套餐 (volcengine-coding-plan)</title>
+    <id>https://ai-cost-radar-nlu.pages.dev/feeds/price-changes.xml#delta-0-volcengine-coding-plan-2026-12-05</id>
     <link href="https://ai-cost-radar-nlu.pages.dev/coding-plan-2026/"/>
-    <updated>2026-12-04T00:17:51Z</updated>
+    <updated>2026-12-05T06:41:44Z</updated>
     <summary>官方规则页指纹异动（未命中指标：dedicated_coding_endpoint），请核对最新月上限、首购特惠与续费原价：https://www.volcengine.com/docs/82379/1925114</summary>
   </entry>
   <entry>
+    <title>[价格异动 2026-12-05] DeepSeek: DeepSeek V4 Flash 0731 (deepseek/deepseek-v4-flash-0731)</title>
+    <id>https://ai-cost-radar-nlu.pages.dev/feeds/price-changes.xml#delta-1-deepseek-deepseek-v4-flash-0731-2026-12-05</id>
+    <link href="https://ai-cost-radar-nlu.pages.dev/#model-deepseek-deepseek-v4-flash-0731"/>
+    <updated>2026-12-05T06:41:44Z</updated>
+    <summary>输入单价 $0.045 -&gt; $0.0458 / 1M，输出单价 $0.27 -&gt; $0.27 / 1M</summary>
+  </entry>
+  <entry>
     <title>[价格异动 2026-12-04] DeepSeek: DeepSeek V4 Flash 0731 (deepseek/deepseek-v4-flash-0731)</title>
-    <id>https://ai-cost-radar-nlu.pages.dev/feeds/price-changes.xml#delta-1-deepseek-deepseek-v4-flash-0731-2026-12-04</id>
+    <id>https://ai-cost-radar-nlu.pages.dev/feeds/price-changes.xml#delta-2-deepseek-deepseek-v4-flash-0731-2026-12-04</id>
     <link href="https://ai-cost-radar-nlu.pages.dev/#model-deepseek-deepseek-v4-flash-0731"/>
     <updated>2026-12-04T00:17:51Z</updated>
     <summary>输入单价 $0.0456 -&gt; $0.045 / 1M，输出单价 $0.27 -&gt; $0.27 / 1M</summary>
   </entry>
   <entry>
     <title>[价格异动 2026-12-02] DeepSeek: DeepSeek V4.1 Flash 1017 (deepseek/deepseek-v4.1-flash-1017)</title>
-    <id>https://ai-cost-radar-nlu.pages.dev/feeds/price-changes.xml#delta-2-deepseek-deepseek-v4.1-flash-1017-2026-12-02</id>
+    <id>https://ai-cost-radar-nlu.pages.dev/feeds/price-changes.xml#delta-3-deepseek-deepseek-v4.1-flash-1017-2026-12-02</id>
     <link href="https://ai-cost-radar-nlu.pages.dev/#model-deepseek-deepseek-v4-1-flash-1017"/>
     <updated>2026-12-02T20:42:01Z</updated>
     <summary>输入单价 $0.3 -&gt; $0.02 / 1M，输出单价 $1.2 -&gt; $0.2 / 1M</summary>
   </entry>
   <entry>
     <title>[价格异动 2026-12-02] DeepSeek: DeepSeek V4.1 Flash (deepseek/deepseek-v4.1-flash)</title>
-    <id>https://ai-cost-radar-nlu.pages.dev/feeds/price-changes.xml#delta-3-deepseek-deepseek-v4.1-flash-2026-12-02</id>
+    <id>https://ai-cost-radar-nlu.pages.dev/feeds/price-changes.xml#delta-4-deepseek-deepseek-v4.1-flash-2026-12-02</id>
     <link href="https://ai-cost-radar-nlu.pages.dev/#model-deepseek-deepseek-v4-1-flash"/>
     <updated>2026-12-02T20:42:01Z</updated>
     <summary>输入单价 $0.051 -&gt; $0.051 / 1M，输出单价 $0.567 -&gt; $0.48 / 1M</summary>
   </entry>
   <entry>
     <title>[价格异动 2026-12-02] Google: Gemma 4 26B A4B (google/gemma-4-26b-a4b-it)</title>
-    <id>https://ai-cost-radar-nlu.pages.dev/feeds/price-changes.xml#delta-4-google-gemma-4-26b-a4b-it-2026-12-02</id>
+    <id>https://ai-cost-radar-nlu.pages.dev/feeds/price-changes.xml#delta-5-google-gemma-4-26b-a4b-it-2026-12-02</id>
     <link href="https://ai-cost-radar-nlu.pages.dev/#model-google-gemma-4-26b-a4b-it"/>
     <updated>2026-12-02T20:42:01Z</updated>
     <summary>输入单价 $0.09 -&gt; $0.0765 / 1M，输出单价 $0.3 -&gt; $0.255 / 1M</summary>
   </entry>
   <entry>
     <title>[价格异动 2026-12-02] DeepSeek: DeepSeek V4 Pro 0813 (deepseek/deepseek-v4-pro-0813)</title>
-    <id>https://ai-cost-radar-nlu.pages.dev/feeds/price-changes.xml#delta-5-deepseek-deepseek-v4-pro-0813-2026-12-02</id>
+    <id>https://ai-cost-radar-nlu.pages.dev/feeds/price-changes.xml#delta-6-deepseek-deepseek-v4-pro-0813-2026-12-02</id>
     <link href="https://ai-cost-radar-nlu.pages.dev/#model-deepseek-deepseek-v4-pro-0813"/>
     <updated>2026-12-02T20:42:01Z</updated>
     <summary>输入单价 $0.0999 -&gt; $0.275 / 1M，输出单价 $5 -&gt; $4.3 / 1M</summary>
   </entry>
   <entry>
     <title>[价格异动 2026-12-02] OpenAI: GPT-5.6 Sol Pro (openai/gpt-5.6-sol-pro)</title>
-    <id>https://ai-cost-radar-nlu.pages.dev/feeds/price-changes.xml#delta-6-openai-gpt-5.6-sol-pro-2026-12-02</id>
+    <id>https://ai-cost-radar-nlu.pages.dev/feeds/price-changes.xml#delta-7-openai-gpt-5.6-sol-pro-2026-12-02</id>
     <link href="https://ai-cost-radar-nlu.pages.dev/#model-openai-gpt-5-6-sol-pro"/>
     <updated>2026-12-02T20:42:01Z</updated>
     <summary>输入单价 $4 -&gt; $5 / 1M，输出单价 $20 -&gt; $30 / 1M</summary>
   </entry>
   <entry>
     <title>[价格异动 2026-12-02] OpenAI: GPT-5.6 Sol (openai/gpt-5.6-sol)</title>
-    <id>https://ai-cost-radar-nlu.pages.dev/feeds/price-changes.xml#delta-7-openai-gpt-5.6-sol-2026-12-02</id>
+    <id>https://ai-cost-radar-nlu.pages.dev/feeds/price-changes.xml#delta-8-openai-gpt-5.6-sol-2026-12-02</id>
     <link href="https://ai-cost-radar-nlu.pages.dev/#model-openai-gpt-5-6-sol"/>
     <updated>2026-12-02T20:42:01Z</updated>
     <summary>输入单价 $4 -&gt; $5 / 1M，输出单价 $20 -&gt; $30 / 1M</summary>
   </entry>
   <entry>
     <title>[价格异动 2026-11-30] DeepSeek: DeepSeek V4.1 Flash 1017 (deepseek/deepseek-v4.1-flash-1017)</title>
-    <id>https://ai-cost-radar-nlu.pages.dev/feeds/price-changes.xml#delta-8-deepseek-deepseek-v4.1-flash-1017-2026-11-30</id>
+    <id>https://ai-cost-radar-nlu.pages.dev/feeds/price-changes.xml#delta-9-deepseek-deepseek-v4.1-flash-1017-2026-11-30</id>
     <link href="https://ai-cost-radar-nlu.pages.dev/#model-deepseek-deepseek-v4-1-flash-1017"/>
     <updated>2026-11-30T06:57:59Z</updated>
     <summary>输入单价 $0.15 -&gt; $0.3 / 1M，输出单价 $0.6 -&gt; $1.2 / 1M</summary>
   </entry>
   <entry>
     <title>[价格异动 2026-11-30] Google: Gemma 4 26B A4B (google/gemma-4-26b-a4b-it)</title>
-    <id>https://ai-cost-radar-nlu.pages.dev/feeds/price-changes.xml#delta-9-google-gemma-4-26b-a4b-it-2026-11-30</id>
+    <id>https://ai-cost-radar-nlu.pages.dev/feeds/price-changes.xml#delta-10-google-gemma-4-26b-a4b-it-2026-11-30</id>
     <link href="https://ai-cost-radar-nlu.pages.dev/#model-google-gemma-4-26b-a4b-it"/>
     <updated>2026-11-30T06:57:59Z</updated>
     <summary>输入单价 $0.0675 -&gt; $0.09 / 1M，输出单价 $0.225 -&gt; $0.3 / 1M</summary>
   </entry>
   <entry>
     <title>[价格异动 2026-11-29] DeepSeek: DeepSeek V4 Flash 0731 (deepseek/deepseek-v4-flash-0731)</title>
-    <id>https://ai-cost-radar-nlu.pages.dev/feeds/price-changes.xml#delta-10-deepseek-deepseek-v4-flash-0731-2026-11-29</id>
+    <id>https://ai-cost-radar-nlu.pages.dev/feeds/price-changes.xml#delta-11-deepseek-deepseek-v4-flash-0731-2026-11-29</id>
     <link href="https://ai-cost-radar-nlu.pages.dev/#model-deepseek-deepseek-v4-flash-0731"/>
     <updated>2026-11-29T06:17:52Z</updated>
     <summary>输入单价 $0.0456 -&gt; $0.0456 / 1M，输出单价 $0.3 -&gt; $0.27 / 1M</summary>
-  </entry>
-  <entry>
-    <title>[价格异动 2026-11-28] DeepSeek: DeepSeek V4.1 Flash (deepseek/deepseek-v4.1-flash)</title>
-    <id>https://ai-cost-radar-nlu.pages.dev/feeds/price-changes.xml#delta-11-deepseek-deepseek-v4.1-flash-2026-11-28</id>
-    <link href="https://ai-cost-radar-nlu.pages.dev/#model-deepseek-deepseek-v4-1-flash"/>
-    <updated>2026-11-28T06:54:29Z</updated>
-    <summary>输入单价 $0.14 -&gt; $0.051 / 1M，输出单价 $0.42 -&gt; $0.567 / 1M</summary>
   </entry>
   <entry>
     <title>[报价核验 2026-11-13] 修正国内三大厂 Coding Plan 月上限 (90,000次/月) 与首购/续费价格口径</title>
     <id>https://ai-cost-radar-nlu.pages.dev/coding-plan-2026/#verified-2026-11-13</id>
     <link href="https://ai-cost-radar-nlu.pages.dev/coding-plan-2026/"/>
     <updated>2026-11-13T00:00:00Z</updated>
-    <summary>核验阿里云百炼（Lite 停新购，Pro 首月 ¥39.90 / 续费 ¥200，上限 6,000/5h · 45,000/周 · 90,000/月）、腾讯云（Lite ¥40 限 18,000/月，Pro ¥200 限 90,000/月）与火山方舟官方规则，同步 89 款海内外模型报价（构建日 2026-12-04）。</summary>
+    <summary>核验阿里云百炼（Lite 停新购，Pro 首月 ¥39.90 / 续费 ¥200，上限 6,000/5h · 45,000/周 · 90,000/月）、腾讯云（Lite ¥40 限 18,000/月，Pro ¥200 限 90,000/月）与火山方舟官方规则，同步 89 款海内外模型报价（构建日 2026-12-05）。</summary>
   </entry>
   <entry>
     <title>[计费模型升级 2026-11-13] Prompt 缓存拆分为「命中率 × 命中单价」并新增思考倍率防重算保护</title>
