@@ -4,14 +4,14 @@
     "cn_direct": 20,
     "global": 69
   },
-  "build_date": "2026-12-06",
-  "updated_at": "2026-12-06",
+  "build_date": "2026-12-07",
+  "updated_at": "2026-12-07",
   "quote_verified_date": "2026-11-13",
-  "last_live_verified_at": "2026-12-06 06:28:31",
+  "last_live_verified_at": "2026-12-07 06:57:27",
   "source": "openrouter_live+curated_cn_2026",
   "fx_rate_usd_to_rmb": 7.2,
   "official_rule_audit": {
-    "checked_at": "2026-12-06T06:28:31Z",
+    "checked_at": "2026-12-07T06:57:27Z",
     "vendors": [
       {
         "plan_id": "aliyun-coding-plan",
@@ -23,7 +23,7 @@
           "pro_promo_39_9"
         ],
         "missing_groups": [],
-        "last_verified_at": "2026-12-06T06:28:31Z",
+        "last_verified_at": "2026-12-07T06:57:27Z",
         "last_verified_groups": [
           "pro_monthly_cap_90k",
           "pro_renewal_200",
@@ -61,12 +61,20 @@
   },
   "price_changes": [
     {
-      "detected_at": "2026-12-06T06:28:31Z",
+      "detected_at": "2026-12-07T06:57:27Z",
       "entity_type": "coding_plan",
       "id": "volcengine-coding-plan",
       "name": "火山方舟 Coding Plan 编程套餐",
       "change_type": "plan_rule_drift_warning",
       "summary_zh": "官方规则页指纹异动（未命中指标：dedicated_coding_endpoint），请核对最新月上限、首购特惠与续费原价：https://www.volcengine.com/docs/82379/1925114"
+    },
+    {
+      "detected_at": "2026-12-07T06:57:27Z",
+      "entity_type": "model",
+      "id": "openai/gpt-5.6-sol",
+      "name": "OpenAI: GPT-5.6 Sol",
+      "change_type": "price_update",
+      "summary_zh": "输入单价 $5 -> $5.5 / 1M，输出单价 $30 -> $33 / 1M"
     },
     {
       "detected_at": "2026-12-06T06:28:31Z",
@@ -179,14 +187,6 @@
       "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
       "change_type": "price_update",
       "summary_zh": "输入单价 $0.3 -> $0.15 / 1M，输出单价 $1.2 -> $0.6 / 1M"
-    },
-    {
-      "detected_at": "2026-11-28T06:54:29Z",
-      "entity_type": "model",
-      "id": "deepseek/deepseek-v4-flash-0731",
-      "name": "DeepSeek: DeepSeek V4 Flash 0731",
-      "change_type": "price_update",
-      "summary_zh": "输入单价 $0.047 -> $0.0456 / 1M，输出单价 $0.3 -> $0.3 / 1M"
     }
   ],
   "coding_plans": [
@@ -2801,41 +2801,6 @@
       "signup_url": "https://openrouter.ai"
     },
     {
-      "id": "baidu/ernie-5.5-flash-preview:free",
-      "anchor_id": "model-baidu-ernie-5-5-flash-preview-free",
-      "name": "Baidu: ERNIE-5.5-Flash-Preview (free)",
-      "provider": "OpenRouter (Global)",
-      "provider_config_key": "openrouter_url",
-      "api_base_url": "https://openrouter.ai/api/v1",
-      "api_model_id": "baidu/ernie-5.5-flash-preview:free",
-      "cache_hit_factor": 1.0,
-      "perf_note": "",
-      "affiliate_url": "https://openrouter.ai",
-      "region": "global",
-      "input_usd_per_1m": 0.0,
-      "output_usd_per_1m": 0.0,
-      "input_rmb_per_1m": 0.0,
-      "output_rmb_per_1m": 0.0,
-      "blended_usd_per_1m": 0.0,
-      "blended_rmb_per_1m": 0.0,
-      "context_length": 1024000,
-      "supports_tools": true,
-      "is_free": true,
-      "has_free_quota": true,
-      "is_batch": false,
-      "open_weights": false,
-      "value_score": 75.4,
-      "tags": [
-        "cheap",
-        "free",
-        "global",
-        "reasoning"
-      ],
-      "bonus_note": "¥0 免费调用层",
-      "bonus_note_en": "$0 Free API Tier",
-      "signup_url": "https://openrouter.ai"
-    },
-    {
       "id": "nvidia/nemotron-3.5-lightning:free",
       "anchor_id": "model-nvidia-nemotron-3-5-lightning-free",
       "name": "NVIDIA: Nemotron 3.5 Lightning (free)",
@@ -3250,40 +3215,6 @@
       "signup_url": "https://openrouter.ai"
     },
     {
-      "id": "openai/gpt-5.6-sol",
-      "anchor_id": "model-openai-gpt-5-6-sol",
-      "name": "OpenAI: GPT-5.6 Sol",
-      "provider": "OpenRouter (Global)",
-      "provider_config_key": "openrouter_url",
-      "api_base_url": "https://openrouter.ai/api/v1",
-      "api_model_id": "openai/gpt-5.6-sol",
-      "cache_hit_factor": 0.5,
-      "perf_note": "",
-      "affiliate_url": "https://openrouter.ai",
-      "region": "global",
-      "input_usd_per_1m": 5.0,
-      "output_usd_per_1m": 30.0,
-      "input_rmb_per_1m": 36.0,
-      "output_rmb_per_1m": 216.0,
-      "blended_usd_per_1m": 11.25,
-      "blended_rmb_per_1m": 81.0,
-      "context_length": 1050000,
-      "supports_tools": true,
-      "is_free": false,
-      "has_free_quota": false,
-      "is_batch": false,
-      "open_weights": false,
-      "value_score": 71.9,
-      "tags": [
-        "coding",
-        "global",
-        "reasoning"
-      ],
-      "bonus_note": "统一多模型按量网关",
-      "bonus_note_en": "Unified Multi-LLM API",
-      "signup_url": "https://openrouter.ai"
-    },
-    {
       "id": "google/gemini-4-hydrogen",
       "anchor_id": "model-google-gemini-4-hydrogen",
       "name": "Google: Gemini 4 Hydrogen",
@@ -3308,6 +3239,40 @@
       "is_batch": false,
       "open_weights": false,
       "value_score": 71.4,
+      "tags": [
+        "coding",
+        "global",
+        "reasoning"
+      ],
+      "bonus_note": "统一多模型按量网关",
+      "bonus_note_en": "Unified Multi-LLM API",
+      "signup_url": "https://openrouter.ai"
+    },
+    {
+      "id": "openai/gpt-5.6-sol",
+      "anchor_id": "model-openai-gpt-5-6-sol",
+      "name": "OpenAI: GPT-5.6 Sol",
+      "provider": "OpenRouter (Global)",
+      "provider_config_key": "openrouter_url",
+      "api_base_url": "https://openrouter.ai/api/v1",
+      "api_model_id": "openai/gpt-5.6-sol",
+      "cache_hit_factor": 0.5,
+      "perf_note": "",
+      "affiliate_url": "https://openrouter.ai",
+      "region": "global",
+      "input_usd_per_1m": 5.5,
+      "output_usd_per_1m": 33.0,
+      "input_rmb_per_1m": 39.6,
+      "output_rmb_per_1m": 237.6,
+      "blended_usd_per_1m": 12.375,
+      "blended_rmb_per_1m": 89.1,
+      "context_length": 1050000,
+      "supports_tools": true,
+      "is_free": false,
+      "has_free_quota": false,
+      "is_batch": false,
+      "open_weights": false,
+      "value_score": 71.3,
       "tags": [
         "coding",
         "global",
@@ -3586,6 +3551,40 @@
       ],
       "bonus_note": "统一多模型按量网关",
       "bonus_note_en": "Unified Multi-LLM API",
+      "signup_url": "https://openrouter.ai"
+    },
+    {
+      "id": "scaledown/toolcall:free",
+      "anchor_id": "model-scaledown-toolcall-free",
+      "name": "ScaleDown: Toolcall (free)",
+      "provider": "OpenRouter (Global)",
+      "provider_config_key": "openrouter_url",
+      "api_base_url": "https://openrouter.ai/api/v1",
+      "api_model_id": "scaledown/toolcall:free",
+      "cache_hit_factor": 1.0,
+      "perf_note": "",
+      "affiliate_url": "https://openrouter.ai",
+      "region": "global",
+      "input_usd_per_1m": 0.0,
+      "output_usd_per_1m": 0.0,
+      "input_rmb_per_1m": 0.0,
+      "output_rmb_per_1m": 0.0,
+      "blended_usd_per_1m": 0.0,
+      "blended_rmb_per_1m": 0.0,
+      "context_length": 1000000,
+      "supports_tools": true,
+      "is_free": true,
+      "has_free_quota": true,
+      "is_batch": false,
+      "open_weights": false,
+      "value_score": 66.8,
+      "tags": [
+        "cheap",
+        "free",
+        "global"
+      ],
+      "bonus_note": "¥0 免费调用层",
+      "bonus_note_en": "$0 Free API Tier",
       "signup_url": "https://openrouter.ai"
     },
     {
