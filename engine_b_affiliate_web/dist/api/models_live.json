@@ -4,14 +4,14 @@
     "cn_direct": 20,
     "global": 69
   },
-  "build_date": "2026-12-07",
-  "updated_at": "2026-12-07",
+  "build_date": "2026-12-08",
+  "updated_at": "2026-12-08",
   "quote_verified_date": "2026-11-13",
-  "last_live_verified_at": "2026-12-07 06:57:27",
+  "last_live_verified_at": "2026-12-08 10:16:47",
   "source": "openrouter_live+curated_cn_2026",
   "fx_rate_usd_to_rmb": 7.2,
   "official_rule_audit": {
-    "checked_at": "2026-12-07T06:57:27Z",
+    "checked_at": "2026-12-08T10:16:47Z",
     "vendors": [
       {
         "plan_id": "aliyun-coding-plan",
@@ -23,7 +23,7 @@
           "pro_promo_39_9"
         ],
         "missing_groups": [],
-        "last_verified_at": "2026-12-07T06:57:27Z",
+        "last_verified_at": "2026-12-08T10:16:47Z",
         "last_verified_groups": [
           "pro_monthly_cap_90k",
           "pro_renewal_200",
@@ -61,7 +61,7 @@
   },
   "price_changes": [
     {
-      "detected_at": "2026-12-07T06:57:27Z",
+      "detected_at": "2026-12-08T10:16:47Z",
       "entity_type": "coding_plan",
       "id": "volcengine-coding-plan",
       "name": "火山方舟 Coding Plan 编程套餐",
@@ -613,6 +613,41 @@
       "is_batch": false,
       "open_weights": true,
       "value_score": 95.6,
+      "tags": [
+        "cheap",
+        "coding",
+        "global",
+        "reasoning"
+      ],
+      "bonus_note": "统一多模型按量网关",
+      "bonus_note_en": "Unified Multi-LLM API",
+      "signup_url": "https://openrouter.ai"
+    },
+    {
+      "id": "qwen/qwen4-35b-a3b:tee",
+      "anchor_id": "model-qwen-qwen4-35b-a3b-tee",
+      "name": "Qwen: Qwen4 35B A3B (TEE)",
+      "provider": "OpenRouter (Global)",
+      "provider_config_key": "openrouter_url",
+      "api_base_url": "https://openrouter.ai/api/v1",
+      "api_model_id": "qwen/qwen4-35b-a3b:tee",
+      "cache_hit_factor": 0.5,
+      "perf_note": "",
+      "affiliate_url": "https://openrouter.ai",
+      "region": "global",
+      "input_usd_per_1m": 0.039,
+      "output_usd_per_1m": 0.29,
+      "input_rmb_per_1m": 0.2808,
+      "output_rmb_per_1m": 2.088,
+      "blended_usd_per_1m": 0.1017,
+      "blended_rmb_per_1m": 0.7326,
+      "context_length": 1048576,
+      "supports_tools": true,
+      "is_free": false,
+      "has_free_quota": false,
+      "is_batch": false,
+      "open_weights": true,
+      "value_score": 94.8,
       "tags": [
         "cheap",
         "coding",
@@ -2868,40 +2903,6 @@
       ],
       "bonus_note": "¥0 免费调用层",
       "bonus_note_en": "$0 Free API Tier",
-      "signup_url": "https://openrouter.ai"
-    },
-    {
-      "id": "openai/gpt-5.3-codex",
-      "anchor_id": "model-openai-gpt-5-3-codex",
-      "name": "OpenAI: GPT-5.3-Codex",
-      "provider": "OpenRouter (Global)",
-      "provider_config_key": "openrouter_url",
-      "api_base_url": "https://openrouter.ai/api/v1",
-      "api_model_id": "openai/gpt-5.3-codex",
-      "cache_hit_factor": 0.5,
-      "perf_note": "",
-      "affiliate_url": "https://openrouter.ai",
-      "region": "global",
-      "input_usd_per_1m": 1.75,
-      "output_usd_per_1m": 14.0,
-      "input_rmb_per_1m": 12.6,
-      "output_rmb_per_1m": 100.8,
-      "blended_usd_per_1m": 4.8125,
-      "blended_rmb_per_1m": 34.65,
-      "context_length": 400000,
-      "supports_tools": true,
-      "is_free": false,
-      "has_free_quota": false,
-      "is_batch": false,
-      "open_weights": false,
-      "value_score": 75.3,
-      "tags": [
-        "coding",
-        "global",
-        "reasoning"
-      ],
-      "bonus_note": "统一多模型按量网关",
-      "bonus_note_en": "Unified Multi-LLM API",
       "signup_url": "https://openrouter.ai"
     },
     {
